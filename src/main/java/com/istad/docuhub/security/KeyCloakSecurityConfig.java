@@ -117,7 +117,7 @@ public class KeyCloakSecurityConfig {
 
                         .requestMatchers(HttpMethod.POST,"/api/v1/adviser_details").hasAnyRole("ADVISER", "ADMIN")
                         .requestMatchers(HttpMethod.GET,"/api/v1/adviser_details/**").permitAll()
-                        .requestMatchers(HttpMethod.PUT,"/api/v1/adviser_details/**").hasAnyRole("ADMIN", "ADVISER")
+                        .requestMatchers(HttpMethod.PATCH,"/api/v1/adviser_details/**").hasAnyRole("ADMIN", "ADVISER")
                         .requestMatchers(HttpMethod.DELETE,"/api/v1/adviser_details/**").hasAnyRole("ADMIN", "ADVISER")
 
                         // --- admin endpoints (all you listed) ---

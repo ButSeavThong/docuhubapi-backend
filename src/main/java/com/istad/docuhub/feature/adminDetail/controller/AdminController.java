@@ -122,7 +122,7 @@ public class AdminController {
         return studentService.findStudentPendingStudents(page, size);
     }
 
-    @PutMapping("student/{userUuid}")
+    @PatchMapping("student/{userUuid}")
     public ResponseEntity<StudentResponse> updateStudentDetail(
             @PathVariable String userUuid,
             @Valid @RequestBody UpdateStudentRequest updateRequest
