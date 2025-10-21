@@ -286,7 +286,6 @@ public class AuthRestController {
 
     @PatchMapping("/user/{uuid}")
     public void updateUser(@PathVariable String uuid, @RequestBody UpdateUserDto updateUserDto) {
-        log.info("User id controller {} ", updateUserDto);
         userService.updateUser(uuid, updateUserDto);
     }
 
